@@ -1,0 +1,41 @@
+# Private working rules for this repository (kept local on purpose)
+REPO_RULES.md
+
+# Built skill archives: rebuild with `python tools/basket.py package`
+dist/
+*.skill
+
+# Local Claude Code state
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Outputs generated when trying a skill out
+skills/presentations/presentation-builder/examples/img/
+*.pptx
+render/
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
