@@ -1,6 +1,9 @@
 # Private working rules for this repository (kept local on purpose)
 REPO_RULES.md
 
+# Inbox for new skills that have not been checked and sorted yet
+unsorted/
+
 # Built skill archives: rebuild with `python tools/basket.py package`
 dist/
 *.skill

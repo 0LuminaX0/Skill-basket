@@ -7,7 +7,7 @@
 **A personal collection of hand-written Agent Skills for Claude: tested on real work, kept small, and ready to drop into Claude Code or claude.ai.**
 
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-D97757?style=flat-square)](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview)
-[![Skills](https://img.shields.io/badge/skills-4-788C5D?style=flat-square)](#-the-skills)
+[![Skills](https://img.shields.io/badge/skills-7-788C5D?style=flat-square)](#-the-skills)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-ready-1F1E1D?style=flat-square)](#claude-code)
 [![claude.ai](https://img.shields.io/badge/claude.ai-uploadable-6A9BCC?style=flat-square)](#claudeai-and-claude-desktop)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](tools/basket.py)
@@ -47,7 +47,17 @@ A skill is a folder with a `SKILL.md` file. Its frontmatter `description` tells 
 
 | Skill | What it does | Output | Needs |
 |---|---|---|---|
+| [**guided-exercises**](skills/study/guided-exercises/SKILL.md) | Tutors you through a problem set one exercise at a time, Socratically: one question per turn, hints escalated one rung at a time, every error named, and the solution only on explicit request. Closes each exercise with a compact write-up for your notes. | Chat session | Nothing |
+| [**guided-exercises-with-materials**](skills/study/guided-exercises-with-materials/SKILL.md) | Extends `guided-exercises`: before each exercise, writes lecture-style background notes from your own course material (repository, slides, books, links) or from the web, without solving the exercise. | Chat session | `guided-exercises`; optional `git`, Poppler |
 | [**cheat-sheet-builder**](skills/study/cheat-sheet-builder/SKILL.md) | Builds an exam-room cheat sheet from course materials: one A4 sheet, two sides, three columns, black and white, then revises it after every practice attempt. | PDF + `.tex` | `pdflatex`, Poppler |
+
+The three study skills work as a set: practise with `guided-exercises`, and feed every slip into the next revision of the cheat sheet.
+
+### Writing
+
+| Skill | What it does | Output | Needs |
+|---|---|---|---|
+| [**linkedin-post-writer**](skills/writing/linkedin-post-writer/SKILL.md) | Drafts and revises LinkedIn posts that read as written by a person: researches how the community talks about the event, strips AI tells such as tricolons and mirrored sentences, and gets tagging and hashtags right. | Post text | Web search, for the research step |
 
 ### Claude Code workflow
 
@@ -125,9 +135,12 @@ Skill-basket/
 │   │       ├── references/         design, diagram and writing rules, loaded on demand
 │   │       ├── scripts/            deck_kit.py, extract_style.py, render.sh
 │   │       └── examples/           a seven-slide reference build
-│   └── study/
-│       └── cheat-sheet-builder/
-│           └── SKILL.md
+│   ├── study/
+│   │   ├── cheat-sheet-builder/
+│   │   ├── guided-exercises/
+│   │   └── guided-exercises-with-materials/
+│   └── writing/
+│       └── linkedin-post-writer/
 ├── tools/
 │   └── basket.py                   list, check, package, install
 └── dist/                           built .skill archives (git-ignored)
