@@ -4,16 +4,18 @@
 
 # Skill Basket
 
-**A personal collection of hand-written Agent Skills for Claude: tested on real work, kept small, and ready to drop into Claude Code or claude.ai.**
+**A personal collection of hand-written Agent Skills for Claude: tested on real work, kept small, and ready to drop into Claude Code or claude.ai. Alongside them, the third-party subagents in active use.**
 
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-D97757?style=flat-square)](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview)
 [![Skills](https://img.shields.io/badge/skills-7-788C5D?style=flat-square)](#-the-skills)
+[![Agents](https://img.shields.io/badge/agents-15-B0AEA5?style=flat-square)](#-the-agents)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-ready-1F1E1D?style=flat-square)](#claude-code)
 [![claude.ai](https://img.shields.io/badge/claude.ai-uploadable-6A9BCC?style=flat-square)](#claudeai-and-claude-desktop)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](tools/basket.py)
 [![Last commit](https://img.shields.io/github/last-commit/0LuminaX0/Skill-basket?style=flat-square)](https://github.com/0LuminaX0/Skill-basket/commits/main)
 
 [The skills](#-the-skills) ·
+[The agents](#-the-agents) ·
 [Install](#-install) ·
 [Repository layout](#-repository-layout) ·
 [Add a skill](#-add-a-skill) ·
@@ -67,6 +69,52 @@ The three study skills work as a set: practise with `guided-exercises`, and feed
 
 <!-- New category? Copy a block above: "### Category", then the table header and one row per skill. -->
 
+## 🤖 The agents
+
+Subagents for Claude Code: each one is a single Markdown file holding a role, its tools and its instructions, which Claude can hand a task to in a separate context. Unlike the skills, these were **not written here**. They are unmodified copies of third-party agents from [Claude Code Templates](https://www.aitmpl.com/agents/) ([source repository](https://github.com/davila7/claude-code-templates)), kept in one place so the set in active use is easy to install and maintain. Go to the original for the latest version.
+
+### Testing and quality
+
+| Agent | What it does | Tags | Original |
+|---|---|---|---|
+| [**qa-expert**](agents/development-tools/qa-expert.md) | Plans test strategy across the development cycle, finds coverage gaps and defines quality metrics. | `testing` `qa` `strategy` | [website](https://www.aitmpl.com/component/agents/development-tools/qa-expert), [GitHub](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/agents/development-tools/qa-expert.md) |
+| [**test-automator**](agents/development-tools/test-automator.md) | Builds automated test frameworks, writes test scripts and wires them into CI/CD. | `testing` `automation` `ci-cd` | [website](https://www.aitmpl.com/component/agents/development-tools/test-automator), [GitHub](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/agents/development-tools/test-automator.md) |
+| [**accessibility-tester**](agents/development-tools/accessibility-tester.md) | Audits an interface against WCAG: screen readers, keyboard navigation, contrast and ARIA. | `testing` `accessibility` `wcag` | [website](https://www.aitmpl.com/component/agents/development-tools/accessibility-tester), [GitHub](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/agents/development-tools/accessibility-tester.md) |
+
+### Design and product
+
+| Agent | What it does | Tags | Original |
+|---|---|---|---|
+| [**ui-ux-designer**](agents/development-team/ui-ux-designer.md) | Critiques interfaces with usability research behind each point and suggests a distinctive visual direction. | `design` `ui` `ux` | [website](https://www.aitmpl.com/component/agents/development-team/ui-ux-designer), [GitHub](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/agents/development-team/ui-ux-designer.md) |
+| [**product-strategist**](agents/business-marketing/product-strategist.md) | Turns market and competitor input into positioning, a prioritised roadmap or a launch plan. | `product` `strategy` `roadmap` | [website](https://www.aitmpl.com/component/agents/business-marketing/product-strategist), [GitHub](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/agents/business-marketing/product-strategist.md) |
+
+### Engineering and infrastructure
+
+| Agent | What it does | Tags | Original |
+|---|---|---|---|
+| [**backend-architect**](agents/development-team/backend-architect.md) | Designs services, API contracts, service boundaries and database schemas. | `backend` `api` `architecture` | [website](https://www.aitmpl.com/component/agents/development-team/backend-architect), [GitHub](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/agents/development-team/backend-architect.md) |
+| [**mobile-developer**](agents/development-team/mobile-developer.md) | Builds cross-platform mobile apps with React Native and Flutter, including offline-first features. | `mobile` `react-native` `flutter` | [website](https://www.aitmpl.com/component/agents/development-team/mobile-developer), [GitHub](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/agents/development-team/mobile-developer.md) |
+| [**database-optimization**](agents/database/database-optimization.md) | Tunes slow queries, indexes and execution plans. | `database` `sql` `performance` | [website](https://www.aitmpl.com/component/agents/database/database-optimization), [GitHub](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/agents/database/database-optimization.md) |
+| [**cloud-architect**](agents/devops-infrastructure/cloud-architect.md) | Designs and reviews cloud infrastructure: migrations, disaster recovery, cost and security. | `cloud` `infrastructure` `architecture` | [website](https://www.aitmpl.com/component/agents/devops-infrastructure/cloud-architect), [GitHub](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/agents/devops-infrastructure/cloud-architect.md) |
+| [**deployment-engineer**](agents/devops-infrastructure/deployment-engineer.md) | Builds and speeds up CI/CD pipelines, release automation and rollbacks. | `devops` `ci-cd` `deployment` | [website](https://www.aitmpl.com/component/agents/devops-infrastructure/deployment-engineer), [GitHub](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/agents/devops-infrastructure/deployment-engineer.md) |
+
+### Data and machine learning
+
+| Agent | What it does | Tags | Original |
+|---|---|---|---|
+| [**data-scientist**](agents/data-ai/data-scientist.md) | Explores data, tests hypotheses, builds predictive models and explains what the results mean. | `data` `statistics` `modelling` | [website](https://www.aitmpl.com/component/agents/data-ai/data-scientist), [GitHub](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/agents/data-ai/data-scientist.md) |
+| [**ml-engineer**](agents/data-ai/ml-engineer.md) | Builds production ML systems from data validation and training to serving and retraining. | `ml` `mlops` `pipelines` | [website](https://www.aitmpl.com/component/agents/data-ai/ml-engineer), [GitHub](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/agents/data-ai/ml-engineer.md) |
+
+### Research and context
+
+| Agent | What it does | Tags | Original |
+|---|---|---|---|
+| [**search-specialist**](agents/ai-specialists/search-specialist.md) | Researches the web with advanced queries, cross-checks sources and rates their credibility. | `research` `web-search` `fact-checking` | [website](https://www.aitmpl.com/component/agents/ai-specialists/search-specialist), [GitHub](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/agents/ai-specialists/search-specialist.md) |
+| [**technical-researcher**](agents/deep-research-team/technical-researcher.md) | Analyses code repositories, API documentation and competing technical solutions. | `research` `code` `documentation` | [website](https://www.aitmpl.com/component/agents/deep-research-team/technical-researcher), [GitHub](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/agents/deep-research-team/technical-researcher.md) |
+| [**context-manager**](agents/development-tools/context-manager.md) | Keeps decisions and state coherent across several agents and long sessions. | `context` `multi-agent` `memory` | [website](https://www.aitmpl.com/component/agents/development-tools/context-manager), [GitHub](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/agents/development-tools/context-manager.md) |
+
+Copied on 13 December 2026, matching upstream commit [`a77dae5`](https://github.com/davila7/claude-code-templates/tree/a77dae5ddf16dec1fc3e4319ba7b886311d26281/cli-tool/components/agents).
+
 ## 📦 Install
 
 ### Claude Code
@@ -99,6 +147,29 @@ Copy-Item -Recurse skills\documents\research-report "$env:USERPROFILE\.claude\sk
 
 </details>
 
+### Agents
+
+Agents work in Claude Code only. `basket.py` handles skills, so copy the agent files by hand into `~/.claude/agents` (all projects) or a project's `.claude/agents` (that project only).
+
+```bash
+mkdir -p ~/.claude/agents
+cp agents/*/*.md ~/.claude/agents/                             # every agent
+cp agents/development-tools/qa-expert.md ~/.claude/agents/     # just one
+```
+
+On Windows PowerShell:
+
+```powershell
+New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\agents"
+Copy-Item agents\*\*.md "$env:USERPROFILE\.claude\agents\"
+```
+
+To get the latest version of one from its source instead, run this in the project that should have it. The argument is the agent's path under `agents/`, without `.md`:
+
+```bash
+npx claude-code-templates@latest --agent development-tools/qa-expert
+```
+
 ### claude.ai and Claude Desktop
 
 Package the skills as `.skill` archives (zip files with the skill folder at the top level), then upload them under **Settings → Capabilities → Skills**.
@@ -120,6 +191,9 @@ python tools/basket.py check   # frontmatter is valid, no emails, tokens or home
 ```text
 Skill-basket/
 ├── README.md
+├── agents/                         third-party subagents, in the same categories as their source
+│   ├── LICENSE                     upstream MIT licence
+│   └── <category>/<agent-name>.md
 ├── assets/
 │   └── basket.svg                  logo
 ├── skills/
@@ -174,6 +248,10 @@ Written and maintained by [@0LuminaX0](https://github.com/0LuminaX0).
 
 `research-report` adapts ideas from others, credited in full in its own [Provenance](skills/documents/research-report/SKILL.md#provenance) section: Scott Cunningham's TikZ rules in MixtapeTools (via `claude-code-my-workflow`), Anthropic's `doc-coauthoring`, Chain-of-Verification (Dhuliawala et al., 2023), K-Dense's `scientific-visualization` and `uncertainty-and-units`, and the `gigio-skills` writing profile.
 
+The [agents](#-the-agents) come from [Claude Code Templates](https://github.com/davila7/claude-code-templates) by Daniel Ávila and its contributors. `ui-ux-designer` was created by [Madina Gbotoe](https://madinagbotoe.com/).
+
 ## License
+
+The files in `agents/` keep their original licences: [MIT](agents/LICENSE), except [`ui-ux-designer`](agents/development-team/ui-ux-designer.md), which is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Everything below applies to the rest of the repository.
 
 No licence has been chosen yet, so all rights are reserved by default. A `LICENSE` file will say otherwise once one is picked.
